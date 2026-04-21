@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "code": "MSK001",
+    "city_code": 77,
+    "uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "type": "WAREHOUSE",
+    "country_code": "RU",
+    "coordinates": {
+      "latitude": 55.7558,
+      "longitude": 37.6173
+    },
+    "address_region": "Московская область",
+    "address_city": "Москва",
+    "address_street": "ул. Тверская",
+    "address_house_number": "1",
+    "address_apartment": null,
+    "work_time": "Пн-Пт 09:00-18:00",
+    "phones": {
+      "phone_number": "+7 (495) 123-45-67",
+      "additional": "доб. 100"
+    }
+  },
+  {
+    "id": 2,
+    "code": "MSK002",
+    "city_code": 77,
+    "uuid": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "type": "PVZ",
+    "country_code": "RU",
+    "coordinates": {
+      "latitude": 55.7512,
+      "longitude": 37.6184
+    },
+    "address_region": "Московская область",
+    "address_city": "Москва",
+    "address_street": "ул. Арбат",
+    "address_house_number": "15",
+    "address_apartment": 3,
+    "work_time": "Пн-Сб 10:00-20:00",
+    "phones": {
+      "phone_number": "+7 (495) 234-56-78",
+      "additional": null
+    }
+  },
+  {
+    "id": 3,
+    "code": "SPB001",
+    "city_code": 78,
+    "uuid": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "type": "WAREHOUSE",
+    "country_code": "RU",
+    "coordinates": {
+      "latitude": 59.9343,
+      "longitude": 30.3351
+    },
+    "address_region": "Ленинградская область",
+    "address_city": "Санкт-Петербург",
+    "address_street": "Невский проспект",
+    "address_house_number": "28",
+    "address_apartment": null,
+    "work_time": "Пн-Пт 08:00-19:00",
+    "phones": {
+      "phone_number": "+7 (812) 345-67-89",
+      "additional": "доб. 200"
+    }
+  },
+  {
+    "id": 4,
+    "code": "SPB002",
+    "city_code": 78,
+    "uuid": "d4e5f6a7-b8c9-0123-defa-234567890123",
+    "type": "POSTAMAT",
+    "country_code": "RU",
+    "coordinates": {
+      "latitude": 59.9391,
+      "longitude": 30.3160
+    },
+    "address_region": "Ленинградская область",
+    "address_city": "Санкт-Петербург",
+    "address_street": "ул. Садовая",
+    "address_house_number": "42",
+    "address_apartment": null,
+    "work_time": "Круглосуточно",
+    "phones": {
+      "phone_number": "+7 (812) 456-78-90",
+      "additional": null
+    }
+  },
+  {
+    "id": 5,
+    "code": "EKB001",
+    "city_code": 66,
+    "uuid": "e5f6a7b8-c9d0-1234-efab-345678901234",
+    "type": "WAREHOUSE",
+    "country_code": "RU",
+    "coordinates": {
+      "latitude": 56.8389,
+      "longitude": 60.6057
+    },
+    "address_region": "Свердловская область",
+    "address_city": "Екатеринбург",
+    "address_street": "ул. Ленина",
+    "address_house_number": "52",
+    "address_apartment": null,
+    "work_time": "Пн-Пт 09:00-17:00",
+    "phones": {
+      "phone_number": "+7 (343) 567-89-01",
+      "additional": null
+    }
+  }
+]
